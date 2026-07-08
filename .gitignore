@@ -1,1 +1,19 @@
+# React
+employee-management-frontend/node_modules/
+employee-management-frontend/dist/
+
+# Spring Boot
+employee-management/employee-management/target/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment files
+.env
+employee-management-frontend/.env
+employee-management/employee-management/.env
 employee-management/employee-management/src/main/resources/application.properties
+
+# Logs
+*.log
